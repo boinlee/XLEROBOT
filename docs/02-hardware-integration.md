@@ -23,5 +23,6 @@
 
 - [XLeRobot 외부 원본과 설치 구조](https://github.com/Vector-Wangel/XLeRobot)
 - [LeRobot 외부 원본](https://github.com/huggingface/lerobot)
+- [3보드 구성 검사와 양팔 제어](../control/)를 공개했습니다. 장비별 설치 이미지는 제외했습니다.
 - 보정·부팅 검증 자체의 공개 영상 링크는 확인하지 못했습니다.
 - [시나리오 영상](https://drive.google.com/file/d/1WkwRq0QLvZG1RTKJBfCMkkJisjQOA_9_/view)은 통합 목표를 설명하는 애니메이션입니다.
