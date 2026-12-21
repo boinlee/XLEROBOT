@@ -1,0 +1,9 @@
+{
+  "room_scene.usda": "d667febc231e07042457050c6f427d1c0ca62bbe171eaac1af82df41aa77ea15",
+  "source/xlerobot/xlerobot_cafe_scenario.usda": "b3c015d7dc25b7bc1f2de80e0e964603c1a7fd01e4971a198f02df4213c54930",
+  "source/lekiwi/textures/tex0.png": "c51eb221f45e90dcc3a58efa72726620d7edf9b26ded759c834c1161b5e73a16",
+  "models/xlerobot_6dof/xlerobot_6dof.urdf": "95a47667c21c27eae5ccfb084158be1ad8e8380e1c0af3a7e997a367ffe08407",
+  "source/room/scene.json": "4e3cd026253991a7752c333571d7194f2d572bdf1ae6fe114ab243084f720a92",
+  "source/xlerobot/anim.json": "eb45cc1bad884c30aebf636f313526d4c6973376028cffef359da355db3e1e51",
+  "source/xlerobot/scene.json": "4e3cd026253991a7752c333571d7194f2d572bdf1ae6fe114ab243084f720a92"
+}

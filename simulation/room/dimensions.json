@@ -1,0 +1,154 @@
+{
+  "units": "meters",
+  "desk": {
+    "width_each": 1.4,
+    "depth": 0.73,
+    "height": 0.72,
+    "left_x": -2.8,
+    "front_y": 2.81
+  },
+  "worktop": {
+    "front_width": 0.7,
+    "back_width": 1.28,
+    "height": 0.72,
+    "depth": 0.6,
+    "wall_x": 0.1,
+    "center_y": 1.4700000000000002
+  },
+  "cloth_stand": {
+    "width": 0.4,
+    "depth": 0.68,
+    "height": 0.7,
+    "wall_x": 0.1,
+    "center_y": 0.49000000000000016
+  },
+  "bag": {
+    "capacity_liters": 75,
+    "height": 0.72,
+    "triangle_opening": [
+      [
+        -0.57,
+        1.2
+      ],
+      [
+        0.04,
+        0.91
+      ],
+      [
+        -0.57,
+        0.69
+      ]
+    ],
+    "mounting": {
+      "method": "plastic lip attached to worktop surface with double-sided tape",
+      "fixed_edge_parameters": [
+        0.08,
+        0.88
+      ],
+      "free_corner": [
+        -0.57,
+        0.69
+      ],
+      "free_corner_sag_m": 0.025,
+      "tape_length_m": 0.07,
+      "tape_width_m": 0.018,
+      "dimensions_basis": "attachment method confirmed by user; tape dimensions and sag estimated"
+    }
+  },
+  "cloth": {
+    "folded_width": 0.18,
+    "folded_depth": 0.14,
+    "folded_thickness": 0.015
+  },
+  "evidence": {
+    "measured_by_user": [
+      "desk.width_each",
+      "desk.depth",
+      "worktop.front_width",
+      "worktop.back_width",
+      "worktop.height",
+      "cloth_stand.width",
+      "cloth_stand.depth",
+      "bag.capacity_liters",
+      "clearances.desk_to_worktop",
+      "clearances.worktop_to_cloth_stand",
+      "tray.width",
+      "tray.depth"
+    ],
+    "estimated_from_photos": [
+      "desk.height",
+      "desk.left_x",
+      "desk.front_y",
+      "worktop.depth",
+      "worktop.wall_x",
+      "cloth_stand.height",
+      "cloth_stand.wall_x",
+      "bag.triangle_opening",
+      "cloth.folded_width",
+      "cloth.folded_depth",
+      "cloth.folded_thickness"
+    ],
+    "derived_from_measurements": [
+      "worktop.center_y",
+      "cloth_stand.center_y",
+      "bag.height"
+    ],
+    "confirmed_by_user": [
+      "bag.mounting.method",
+      "tray.source_plate_uv quadrant",
+      "tray.source_cup_uv quadrant",
+      "tray.source_trash_uv quadrant",
+      "paper_plate.material",
+      "paper_plate.grasp",
+      "paper_plate.stack_depth_alignment"
+    ]
+  },
+  "clearances": {
+    "desk_to_worktop": 0.7,
+    "worktop_to_cloth_stand": 0.14,
+    "reference": "nearest furniture edges in floor plan, excluding hanging bag"
+  },
+  "trash": {
+    "mesh_scale": [
+      1.7,
+      1.5,
+      1
+    ],
+    "appearance": "crumpled beige paper in front of cups, on black tray",
+    "placement_basis": "user-confirmed lower-right quadrant; exact center set to quadrant center"
+  },
+  "tray": {
+    "width": 0.43,
+    "depth": 0.33,
+    "front_margin": 0.01,
+    "source_plate_uv": [
+      0.0825,
+      -0.1075
+    ],
+    "source_cup_uv": [
+      0.0825,
+      0.1075
+    ],
+    "source_trash_uv": [
+      -0.0825,
+      0.1075
+    ],
+    "view": "robot facing worktop: u positive toward wall, v positive to robot right",
+    "plate_stack_front_offset": 0.3,
+    "plate_stack_left_offset": 0.3,
+    "cup_stack_front_offset": 0.3,
+    "cup_stack_right_offset": 0.31
+  },
+  "paper_plate": {
+    "material": "disposable paper plate",
+    "wall_thickness_m": 0.0008,
+    "stack_step_m": 0.003,
+    "grasp_offset_from_center_m": [
+      -0.07,
+      0,
+      0.0012
+    ],
+    "grasp": "fingers approach from front under paper rim, support underside",
+    "stack_depth_alignment": "worktop front-back midline"
+  }
+}
